@@ -1,4 +1,4 @@
-const VERSION = 'lingua-reader-v1';
+const VERSION = 'lingua-reader-v3';
 
 const SHELL = [
   './',
