@@ -1,0 +1,18 @@
+{
+  "name": "Lingua Reader",
+  "short_name": "Reader",
+  "description": "Offline-first EPUB and PDF reader. Tap any word for meaning, Hindi translation, pronunciation and saved vocabulary.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f7f4",
+  "theme_color": "#2d6e55",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["books", "education", "productivity"],
+  "icons": [
+    { "src": "icon.svg",          "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
